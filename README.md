@@ -60,3 +60,18 @@
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&color=FF5733&lines=Thanks+for+visiting+✌️;" />
 </h1>
+
+
+## Featured Projects
+
+1. [QuickSub](https://github.com/0xSafkat20/QuickSub) — subscription storefront for Bangladesh with SSLCommerz checkout and admin operations.
+2. [Paikari_Dokan](https://github.com/0xSafkat20/Paikari_Dokan) — wholesale inventory, sales, and distribution foundation.
+3. [Smart_Campus](https://github.com/0xSafkat20/Smart_Campus) — admission seat holds that never double-promise a seat.
+4. [ForgetFit](https://github.com/0xSafkat20/ForgetFit) — gym website plus member, booking, and attendance operations.
+5. [Order_Flow](https://github.com/0xSafkat20/Order_Flow) — seller dashboard concept for orders, COD, and stock.
+6. [Enterprise-HRMS-QA-Project](https://github.com/0xSafkat20/Enterprise-HRMS-QA-Project) — six-role HRMS testing with RBAC checks.
+7. [CRM-System-QA-Project](https://github.com/0xSafkat20/CRM-System-QA-Project) — a CRM built to be tested across UI, API, and database.
+8. [ECommerce_QA_Project](https://github.com/0xSafkat20/ECommerce_QA_Project) — requirements traced to Playwright automation and CI evidence.
+9. [Dokan_Ghor](https://github.com/0xSafkat20/Dokan_Ghor) — clothing-shop variants, POS, storefront orders, and payroll.
+10. [ResQBangla](https://github.com/0xSafkat20/ResQBangla) — district relief-coordination registry scaffold.
+11. [Developer_Protfolio](https://github.com/0xSafkat20/Developer_Protfolio) — archived first HTML/CSS portfolio, kept as a learning record.
