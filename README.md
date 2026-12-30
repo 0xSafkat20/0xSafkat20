@@ -75,3 +75,10 @@
 9. [Dokan_Ghor](https://github.com/0xSafkat20/Dokan_Ghor) — clothing-shop variants, POS, storefront orders, and payroll.
 10. [ResQBangla](https://github.com/0xSafkat20/ResQBangla) — district relief-coordination registry scaffold.
 11. [Developer_Protfolio](https://github.com/0xSafkat20/Developer_Protfolio) — archived first HTML/CSS portfolio, kept as a learning record.
+
+
+I build small, tested products from Dhaka — React in front, PostgreSQL behind, QA in between.
+
+## Education
+
+BSc in Computer Science and Engineering, American International University-Bangladesh (AIUB), 2026.
